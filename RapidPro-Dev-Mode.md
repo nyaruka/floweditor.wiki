@@ -1,5 +1,3 @@
-# Running Dev Editor in RapidPro
-
 Running the flow editor in dev mode for RapidPro is possible but requires some specific settings. You will need to run nginx as a proxy.
 
 Configured nginx as follows (rapidpro.conf):
